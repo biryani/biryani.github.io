@@ -81,7 +81,7 @@ papers:
 
   - key: shastry2022reliable
     url: https://arxiv.org/abs/2210.06971
-    label: Reliable quantum kernel classification using fewer circuit evaluations
+    label: Shot-frugal and robust quantum kernel classifiers
     quantum: 0.5
     ml: 0.5
     stat: 0.0
@@ -185,3 +185,19 @@ papers:
     ml: 0.3
     stat: 0.3
     nudge: [8, -14]
+
+  - key: aktar2026trotter
+    url: https://arxiv.org/abs/2612.36032
+    label: Efficient Trotter term ordering for molecular Hamiltonians
+    quantum: 1.0
+    ml: 0.0
+    stat: 0.0
+    nudge: [28, -13]
+
+  - key: morgan2026prediction
+    url: https://arxiv.org/abs/2612.19465
+    label: Prediction of Trotter errors in long-time molecular Hamiltonian simulation
+    quantum: 1.0
+    ml: 0.0
+    stat: 0.0
+    nudge: [-3, -34]
